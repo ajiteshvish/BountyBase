@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "./scripts/run-next-with-node.sh dev --turbopack",
-    "dev:webpack": "./scripts/run-next-with-node.sh dev --webpack",
-    "dev:turbo": "./scripts/run-next-with-node.sh dev --turbopack",
-    "build": "./scripts/run-next-with-node.sh build",
-    "start": "./scripts/run-next-with-node.sh start",
+    "dev": "node ./scripts/run-next-with-node.mjs dev --turbopack",
+    "dev:webpack": "node ./scripts/run-next-with-node.mjs dev --webpack",
+    "dev:turbo": "node ./scripts/run-next-with-node.mjs dev --turbopack",
+    "build": "node ./scripts/run-next-with-node.mjs build --webpack",
+    "start": "node ./scripts/run-next-with-node.mjs start",
     "lint": "eslint"
   },
   "engines": {
