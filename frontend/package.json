@@ -1,0 +1,39 @@
+{
+  "name": "web3-algorand",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "./scripts/run-next-with-node.sh dev --turbopack",
+    "dev:webpack": "./scripts/run-next-with-node.sh dev --webpack",
+    "dev:turbo": "./scripts/run-next-with-node.sh dev --turbopack",
+    "build": "./scripts/run-next-with-node.sh build",
+    "start": "./scripts/run-next-with-node.sh start",
+    "lint": "eslint"
+  },
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "dependencies": {
+    "@perawallet/connect": "^1.5.2",
+    "algosdk": "^3.5.2",
+    "js-sha512": "^0.9.0",
+    "long": "^5.3.2",
+    "next": "^16.2.1",
+    "protobufjs": "^8.0.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-hot-toast": "^2.6.0",
+    "tweetnacl": "^1.0.3",
+    "vlq": "^2.0.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.2.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

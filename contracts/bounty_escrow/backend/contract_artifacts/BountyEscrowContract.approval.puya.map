@@ -1,0 +1,5052 @@
+{
+  "version": 3,
+  "sources": [
+    "../../contract.py"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAuBQ;AAAe;;AAAf;AACA;AAAyB;AAAzB;AACA;;AAAgB;AAAhB;AACA;AAAc;;AAAd;AACA;;AAAc;;AAAd;AACA;;AAAwB;AAAxB;AACA;;AAAyB;AAAzB;AAfR;;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;;;;;;;AAkBK;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAP;AACA;;AAAA;AACO;AAAW;;AAAX;AAAP;AAEA;AAAA;;AAAA;AACA;AAAA;;AAAA;AACA;;AAAA;AAAA;AACA;AAAc;;AAAd;AATH;AAAA;AAcU;AAAA;AAAA;AAAA;AAAyB;;;AAAzB;AAHV;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAKA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACO;AAAA;;AAAc;;AAAd;AAAP;AACO;AAAA;;AAAgB;;AAAhB;AAAP;AACO;;AARA;AAAA;AAAA;AAAA;AAAyB;;;AAAzB;AAQA;AAAP;AAEA;AAAc;;AAAd;AARH;AAAA;AAUA;;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAP;AACO;;AAA2B;AAAA;;AAAA;AAAA;AAA3B;AAAP;AACO;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACyB;AAAlB;;AAAA;AAAA;AAAA;;AAAA;AAAP;AAE+B;;;AAA/B;AAAiB;;AAAjB;AAAA;AAAA;;AAAA;AAAA;AACwB;AAAA;;AAAA;AAAA;AAAwB;AAAxB;AAAxB;;AAAA;AAAA;AARH;AAAA;AAYU;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAP;AACO;;AAA0B;AAAA;;AAAA;AAAA;AAA1B;AAAP;AAEG;AAAA;;AAAA;AAAA;AAAX;;;AACY;AAAc;;AAAd;AACA;;AAAyB;;AAAzB;AAPP;AAAA;AASO;AAAc;;AAAd;;;;AAIG;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACO;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAP;AAEA;AAAc;;AAAd;AALH;AAAA;AAOA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAEU;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAP;AACO;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAA;;;AAA0B;AAAA;AAAA;AAAA;AAAe;;AAAf;AAA1B;;;;AAAP;AACiB;AAAV;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAP;AACiB;AAAA;AAAA;AAAA;AAAV;;AAAA;AAAP;AAEA;AAEW;AAAA;AAAA;AAAA;;;;;;AAFX;;;AAAA;;;AAAA;AAKA;;AAAA;AAAA;AACA;AAAc;;AAAd;AAbH;AAAA;;;;;AAiBU;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAA;;AAAA;AAAP;AACO;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAP;AAEA;AAEW;AAAA;AAAA;AAAA;;;;;AAFX;;;AAAA;;;AAAA;AAIA;AAAc;;AAAd;AATH;AAAA;AAWA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAEU;;AAAc;;AAAd;AAAP;AACO;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAA;;;AAAkC;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAlC;;;;AAAP;AACiB;AAAV;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAP;AACiB;AAAA;AAAA;AAAA;AAAV;;AAAA;AAAP;AAEA;AAEW;AAAA;AAAA;AAAA;;;;;;AAFX;;;AAAA;;;AAAA;AAKA;;AAAA;AAAA;AACA;AAAc;;AAAd;AAbH;AAAA;;;;;AAiBU;;AAAc;;AAAd;AAAP;AACO;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAA;;;AAAkC;AAAA;AAAA;AAAA;AAAe;;AAAf;AAAlC;;;;AAAP;AAEA;AACa;AAAA;AAAA;AAAA;AACF;AAAA;AAAA;AAAA;;;;;AAFX;;;AAAA;;;AAAA;AAIA;AAAc;;AAAd;AATH;AAAA;;;;;AAaU;AAAA;AAAA;AAAA;AAFV;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAMU;AAAA;;AAAA;AAAA;AAFV;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAIA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAEuB;AAAb;AAAA;AAAA;AAAA;;AAFV;;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAIA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAEU;AAAA;AAAA;AAAA;AAAwC;;AAAxC;;AAAA;AAFV;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA",
+  "op_pc_offset": 0,
+  "pc_events": {
+    "1": {
+      "subroutine": "algopy.arc4.ARC4Contract.approval_program",
+      "params": {},
+      "block": "main",
+      "stack_in": [],
+      "op": "intcblock 0 1 32 8"
+    },
+    "7": {
+      "op": "bytecblock \"status\" \"creator\" \"reward_microalgos\" \"submission:\" \"submission_count\" 0x151f7c75 0x756e6465725f726576696577 \"deadline\" 0x6f70656e \"winner\" 0x6469737075746564 0x6472616674 \"review_started_at\" 0x70656e64696e675f66756e64696e67 0x65787069726564 0x636f6d706c65746564 0x726566756e646564"
+    },
+    "186": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "188": {
+      "op": "bnz main_after_if_else@2",
+      "stack_out": []
+    },
+    "191": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\""
+      ],
+      "stack_out": [
+        "\"creator\""
+      ]
+    },
+    "192": {
+      "op": "global ZeroAddress",
+      "defined_out": [
+        "\"creator\"",
+        "tmp%0#2"
+      ],
+      "stack_out": [
+        "\"creator\"",
+        "tmp%0#2"
+      ]
+    },
+    "194": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "195": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\""
+      ],
+      "stack_out": [
+        "\"reward_microalgos\""
+      ]
+    },
+    "196": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "0"
+      ],
+      "stack_out": [
+        "\"reward_microalgos\"",
+        "0"
+      ]
+    },
+    "197": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "198": {
+      "op": "bytec 7 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\""
+      ],
+      "stack_out": [
+        "\"deadline\""
+      ]
+    },
+    "200": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"deadline\"",
+        "0"
+      ]
+    },
+    "201": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "202": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\""
+      ],
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "203": {
+      "op": "bytec 11 // 0x6472616674",
+      "defined_out": [
+        "\"status\"",
+        "0x6472616674"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x6472616674"
+      ]
+    },
+    "205": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "206": {
+      "op": "bytec 9 // \"winner\"",
+      "defined_out": [
+        "\"winner\""
+      ],
+      "stack_out": [
+        "\"winner\""
+      ]
+    },
+    "208": {
+      "op": "global ZeroAddress",
+      "defined_out": [
+        "\"winner\"",
+        "tmp%1#2"
+      ],
+      "stack_out": [
+        "\"winner\"",
+        "tmp%1#2"
+      ]
+    },
+    "210": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "211": {
+      "op": "bytec 4 // \"submission_count\"",
+      "defined_out": [
+        "\"submission_count\""
+      ],
+      "stack_out": [
+        "\"submission_count\""
+      ]
+    },
+    "213": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"submission_count\"",
+        "0"
+      ]
+    },
+    "214": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "215": {
+      "op": "bytec 12 // \"review_started_at\"",
+      "defined_out": [
+        "\"review_started_at\""
+      ],
+      "stack_out": [
+        "\"review_started_at\""
+      ]
+    },
+    "217": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"review_started_at\"",
+        "0"
+      ]
+    },
+    "218": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "219": {
+      "block": "main_after_if_else@2",
+      "stack_in": [],
+      "op": "txn NumAppArgs",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "221": {
+      "op": "bz main___algopy_default_create@23",
+      "stack_out": []
+    },
+    "224": {
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "226": {
+      "op": "!",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "227": {
+      "op": "assert",
+      "stack_out": []
+    },
+    "228": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "230": {
+      "op": "assert",
+      "stack_out": []
+    },
+    "231": {
+      "op": "pushbytess 0xc5e11bad 0x8f0922c2 0xb2095535 0x98af62bc 0x46175ebf 0xfa190cee 0x426370cc 0x8a73beef 0x21fb4996 0x4d0e032f 0xfc39adc2 0x59998301 0x595905fb 0x176c0689 // method \"bootstrap_bounty(address,uint64,uint64)void\", method \"minimum_funding_amount()uint64\", method \"fund_bounty(pay)void\", method \"submit_work(byte[])void\", method \"close_submissions()void\", method \"mark_disputed()void\", method \"approve_winner(address)void\", method \"refund_creator()void\", method \"dao_approve_winner(address)void\", method \"dao_refund_creator()void\", method \"get_status()byte[]\", method \"get_submission_count()uint64\", method \"has_submission(address)bool\", method \"get_submission_hash(address)byte[]\"",
+      "defined_out": [
+        "Method(approve_winner(address)void)",
+        "Method(bootstrap_bounty(address,uint64,uint64)void)",
+        "Method(close_submissions()void)",
+        "Method(dao_approve_winner(address)void)",
+        "Method(dao_refund_creator()void)",
+        "Method(fund_bounty(pay)void)",
+        "Method(get_status()byte[])",
+        "Method(get_submission_count()uint64)",
+        "Method(get_submission_hash(address)byte[])",
+        "Method(has_submission(address)bool)",
+        "Method(mark_disputed()void)",
+        "Method(minimum_funding_amount()uint64)",
+        "Method(refund_creator()void)",
+        "Method(submit_work(byte[])void)"
+      ],
+      "stack_out": [
+        "Method(bootstrap_bounty(address,uint64,uint64)void)",
+        "Method(minimum_funding_amount()uint64)",
+        "Method(fund_bounty(pay)void)",
+        "Method(submit_work(byte[])void)",
+        "Method(close_submissions()void)",
+        "Method(mark_disputed()void)",
+        "Method(approve_winner(address)void)",
+        "Method(refund_creator()void)",
+        "Method(dao_approve_winner(address)void)",
+        "Method(dao_refund_creator()void)",
+        "Method(get_status()byte[])",
+        "Method(get_submission_count()uint64)",
+        "Method(has_submission(address)bool)",
+        "Method(get_submission_hash(address)byte[])"
+      ]
+    },
+    "303": {
+      "op": "txna ApplicationArgs 0",
+      "defined_out": [
+        "Method(approve_winner(address)void)",
+        "Method(bootstrap_bounty(address,uint64,uint64)void)",
+        "Method(close_submissions()void)",
+        "Method(dao_approve_winner(address)void)",
+        "Method(dao_refund_creator()void)",
+        "Method(fund_bounty(pay)void)",
+        "Method(get_status()byte[])",
+        "Method(get_submission_count()uint64)",
+        "Method(get_submission_hash(address)byte[])",
+        "Method(has_submission(address)bool)",
+        "Method(mark_disputed()void)",
+        "Method(minimum_funding_amount()uint64)",
+        "Method(refund_creator()void)",
+        "Method(submit_work(byte[])void)",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "Method(bootstrap_bounty(address,uint64,uint64)void)",
+        "Method(minimum_funding_amount()uint64)",
+        "Method(fund_bounty(pay)void)",
+        "Method(submit_work(byte[])void)",
+        "Method(close_submissions()void)",
+        "Method(mark_disputed()void)",
+        "Method(approve_winner(address)void)",
+        "Method(refund_creator()void)",
+        "Method(dao_approve_winner(address)void)",
+        "Method(dao_refund_creator()void)",
+        "Method(get_status()byte[])",
+        "Method(get_submission_count()uint64)",
+        "Method(has_submission(address)bool)",
+        "Method(get_submission_hash(address)byte[])",
+        "tmp%6#0"
+      ]
+    },
+    "306": {
+      "op": "match bootstrap_bounty minimum_funding_amount fund_bounty submit_work close_submissions mark_disputed approve_winner refund_creator dao_approve_winner dao_refund_creator get_status get_submission_count has_submission get_submission_hash",
+      "stack_out": []
+    },
+    "336": {
+      "op": "err"
+    },
+    "337": {
+      "block": "main___algopy_default_create@23",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "339": {
+      "op": "!",
+      "defined_out": [
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0"
+      ]
+    },
+    "340": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%8#0",
+        "tmp%9#0"
+      ]
+    },
+    "342": {
+      "op": "!",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0",
+        "tmp%10#0"
+      ]
+    },
+    "343": {
+      "op": "&&",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0"
+      ]
+    },
+    "344": {
+      "op": "return",
+      "defined_out": [],
+      "stack_out": []
+    },
+    "345": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.bootstrap_bounty[routing]",
+      "params": {},
+      "block": "bootstrap_bounty",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "creator#0"
+      ],
+      "stack_out": [
+        "creator#0"
+      ]
+    },
+    "348": {
+      "op": "dup",
+      "defined_out": [
+        "creator#0",
+        "creator#0 (copy)"
+      ],
+      "stack_out": [
+        "creator#0",
+        "creator#0 (copy)"
+      ]
+    },
+    "349": {
+      "op": "len",
+      "defined_out": [
+        "creator#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "len%0#0"
+      ]
+    },
+    "350": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "creator#0",
+        "len%0#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "351": {
+      "op": "==",
+      "defined_out": [
+        "creator#0",
+        "eq%0#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "eq%0#0"
+      ]
+    },
+    "352": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "creator#0"
+      ]
+    },
+    "353": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "creator#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "tmp%2#0"
+      ]
+    },
+    "356": {
+      "op": "dup",
+      "defined_out": [
+        "creator#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ],
+      "stack_out": [
+        "creator#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ]
+    },
+    "357": {
+      "op": "len",
+      "defined_out": [
+        "creator#0",
+        "len%1#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "tmp%2#0",
+        "len%1#0"
+      ]
+    },
+    "358": {
+      "op": "intc_3 // 8",
+      "defined_out": [
+        "8",
+        "creator#0",
+        "len%1#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "tmp%2#0",
+        "len%1#0",
+        "8"
+      ]
+    },
+    "359": {
+      "op": "==",
+      "defined_out": [
+        "creator#0",
+        "eq%1#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "tmp%2#0",
+        "eq%1#0"
+      ]
+    },
+    "360": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "creator#0",
+        "tmp%2#0"
+      ]
+    },
+    "361": {
+      "op": "btoi",
+      "defined_out": [
+        "creator#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0"
+      ]
+    },
+    "362": {
+      "op": "txna ApplicationArgs 3",
+      "defined_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0"
+      ]
+    },
+    "365": {
+      "op": "dup",
+      "defined_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0",
+        "tmp%4#0 (copy)"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0",
+        "tmp%4#0 (copy)"
+      ]
+    },
+    "366": {
+      "op": "len",
+      "defined_out": [
+        "creator#0",
+        "len%2#0",
+        "reward_microalgos#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0",
+        "len%2#0"
+      ]
+    },
+    "367": {
+      "op": "intc_3 // 8",
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0",
+        "len%2#0",
+        "8"
+      ]
+    },
+    "368": {
+      "op": "==",
+      "defined_out": [
+        "creator#0",
+        "eq%2#0",
+        "reward_microalgos#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0",
+        "eq%2#0"
+      ]
+    },
+    "369": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "tmp%4#0"
+      ]
+    },
+    "370": {
+      "op": "btoi",
+      "defined_out": [
+        "creator#0",
+        "deadline#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0"
+      ]
+    },
+    "371": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "creator#0",
+        "deadline#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "0"
+      ]
+    },
+    "372": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "creator#0",
+        "deadline#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "373": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "creator#0",
+        "deadline#0",
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "374": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "375": {
+      "op": "bytec 11 // 0x6472616674",
+      "defined_out": [
+        "0x6472616674",
+        "creator#0",
+        "deadline#0",
+        "maybe_value%0#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "maybe_value%0#0",
+        "0x6472616674"
+      ]
+    },
+    "377": {
+      "op": "==",
+      "defined_out": [
+        "creator#0",
+        "deadline#0",
+        "reward_microalgos#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "tmp%0#1"
+      ]
+    },
+    "378": {
+      "error": "bounty already initialized",
+      "op": "assert // bounty already initialized",
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0"
+      ]
+    },
+    "379": {
+      "op": "dig 1",
+      "defined_out": [
+        "creator#0",
+        "deadline#0",
+        "reward_microalgos#0",
+        "reward_microalgos#0 (copy)"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "reward_microalgos#0 (copy)"
+      ]
+    },
+    "381": {
+      "error": "reward must be greater than zero",
+      "op": "assert // reward must be greater than zero",
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0"
+      ]
+    },
+    "382": {
+      "op": "dup"
+    },
+    "383": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "creator#0",
+        "deadline#0",
+        "deadline#0 (copy)",
+        "reward_microalgos#0",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "deadline#0 (copy)",
+        "tmp%2#1"
+      ]
+    },
+    "385": {
+      "op": ">",
+      "defined_out": [
+        "creator#0",
+        "deadline#0",
+        "reward_microalgos#0",
+        "tmp%3#1"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "tmp%3#1"
+      ]
+    },
+    "386": {
+      "error": "deadline must be in the future",
+      "op": "assert // deadline must be in the future",
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0"
+      ]
+    },
+    "387": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "creator#0",
+        "deadline#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "creator#0",
+        "reward_microalgos#0",
+        "deadline#0",
+        "\"creator\""
+      ]
+    },
+    "388": {
+      "op": "uncover 3",
+      "stack_out": [
+        "reward_microalgos#0",
+        "deadline#0",
+        "\"creator\"",
+        "creator#0"
+      ]
+    },
+    "390": {
+      "op": "app_global_put",
+      "stack_out": [
+        "reward_microalgos#0",
+        "deadline#0"
+      ]
+    },
+    "391": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "deadline#0",
+        "reward_microalgos#0"
+      ],
+      "stack_out": [
+        "reward_microalgos#0",
+        "deadline#0",
+        "\"reward_microalgos\""
+      ]
+    },
+    "392": {
+      "op": "uncover 2",
+      "stack_out": [
+        "deadline#0",
+        "\"reward_microalgos\"",
+        "reward_microalgos#0"
+      ]
+    },
+    "394": {
+      "op": "app_global_put",
+      "stack_out": [
+        "deadline#0"
+      ]
+    },
+    "395": {
+      "op": "bytec 7 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "deadline#0"
+      ],
+      "stack_out": [
+        "deadline#0",
+        "\"deadline\""
+      ]
+    },
+    "397": {
+      "op": "swap",
+      "stack_out": [
+        "\"deadline\"",
+        "deadline#0"
+      ]
+    },
+    "398": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "399": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "400": {
+      "op": "bytec 13 // 0x70656e64696e675f66756e64696e67",
+      "defined_out": [
+        "\"status\"",
+        "0x70656e64696e675f66756e64696e67"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x70656e64696e675f66756e64696e67"
+      ]
+    },
+    "402": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "403": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "404": {
+      "op": "return",
+      "stack_out": []
+    },
+    "405": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.minimum_funding_amount[routing]",
+      "params": {},
+      "block": "minimum_funding_amount",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "406": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"reward_microalgos\""
+      ]
+    },
+    "407": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "408": {
+      "error": "check self.reward_microalgos exists",
+      "op": "assert // check self.reward_microalgos exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "409": {
+      "op": "pushint 3000",
+      "defined_out": [
+        "3000",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "3000"
+      ]
+    },
+    "412": {
+      "op": "+",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "413": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "414": {
+      "op": "bytec 5 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "416": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "417": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "418": {
+      "op": "log",
+      "stack_out": []
+    },
+    "419": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "420": {
+      "op": "return",
+      "stack_out": []
+    },
+    "421": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.fund_bounty[routing]",
+      "params": {},
+      "block": "fund_bounty",
+      "stack_in": [],
+      "op": "txn GroupIndex",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "423": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "1"
+      ]
+    },
+    "424": {
+      "op": "-",
+      "defined_out": [
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0"
+      ]
+    },
+    "425": {
+      "op": "dup",
+      "defined_out": [
+        "pay#0",
+        "pay#0 (copy)"
+      ],
+      "stack_out": [
+        "pay#0",
+        "pay#0 (copy)"
+      ]
+    },
+    "426": {
+      "op": "gtxns TypeEnum",
+      "defined_out": [
+        "gtxn_type%0#0",
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "gtxn_type%0#0"
+      ]
+    },
+    "428": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "gtxn_type%0#0",
+        "pay",
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "gtxn_type%0#0",
+        "pay"
+      ]
+    },
+    "429": {
+      "op": "==",
+      "defined_out": [
+        "gtxn_type_matches%0#0",
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "gtxn_type_matches%0#0"
+      ]
+    },
+    "430": {
+      "error": "transaction type is pay",
+      "op": "assert // transaction type is pay",
+      "stack_out": [
+        "pay#0"
+      ]
+    },
+    "431": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "0"
+      ]
+    },
+    "432": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "433": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "434": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "pay#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "435": {
+      "op": "bytec 13 // 0x70656e64696e675f66756e64696e67",
+      "defined_out": [
+        "0x70656e64696e675f66756e64696e67",
+        "maybe_value%0#0",
+        "pay#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "maybe_value%0#0",
+        "0x70656e64696e675f66756e64696e67"
+      ]
+    },
+    "437": {
+      "op": "==",
+      "defined_out": [
+        "pay#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%0#1"
+      ]
+    },
+    "438": {
+      "error": "bounty is not waiting for funding",
+      "op": "assert // bounty is not waiting for funding",
+      "stack_out": [
+        "pay#0"
+      ]
+    },
+    "439": {
+      "op": "txn Sender",
+      "defined_out": [
+        "pay#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%1#0"
+      ]
+    },
+    "441": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "pay#0",
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "442": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0",
+        "pay#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%1#0",
+        "0",
+        "\"creator\""
+      ]
+    },
+    "443": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "pay#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "444": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "pay#0",
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "445": {
+      "op": "==",
+      "defined_out": [
+        "pay#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%2#0"
+      ]
+    },
+    "446": {
+      "error": "only creator can fund the bounty",
+      "op": "assert // only creator can fund the bounty",
+      "stack_out": [
+        "pay#0"
+      ]
+    },
+    "447": {
+      "op": "dup",
+      "stack_out": [
+        "pay#0",
+        "pay#0 (copy)"
+      ]
+    },
+    "448": {
+      "op": "gtxns Sender",
+      "defined_out": [
+        "pay#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%3#0"
+      ]
+    },
+    "450": {
+      "op": "txn Sender",
+      "defined_out": [
+        "pay#0",
+        "tmp%3#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%3#0",
+        "tmp%4#0"
+      ]
+    },
+    "452": {
+      "op": "==",
+      "defined_out": [
+        "pay#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%5#0"
+      ]
+    },
+    "453": {
+      "error": "payment sender must match app call sender",
+      "op": "assert // payment sender must match app call sender",
+      "stack_out": [
+        "pay#0"
+      ]
+    },
+    "454": {
+      "op": "dup",
+      "stack_out": [
+        "pay#0",
+        "pay#0 (copy)"
+      ]
+    },
+    "455": {
+      "op": "gtxns Receiver",
+      "defined_out": [
+        "pay#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%6#0"
+      ]
+    },
+    "457": {
+      "op": "global CurrentApplicationAddress",
+      "defined_out": [
+        "pay#0",
+        "tmp%6#0",
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%6#0",
+        "tmp%7#0"
+      ]
+    },
+    "459": {
+      "op": "==",
+      "defined_out": [
+        "pay#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "pay#0",
+        "tmp%8#0"
+      ]
+    },
+    "460": {
+      "error": "payment must fund the app account",
+      "op": "assert // payment must fund the app account",
+      "stack_out": [
+        "pay#0"
+      ]
+    },
+    "461": {
+      "op": "gtxns Amount",
+      "defined_out": [
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%9#0"
+      ]
+    },
+    "463": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%9#0",
+        "0"
+      ]
+    },
+    "464": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%9#0",
+        "0",
+        "\"reward_microalgos\""
+      ]
+    },
+    "465": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#1",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%9#0",
+        "maybe_value%0#1",
+        "maybe_exists%0#0"
+      ]
+    },
+    "466": {
+      "error": "check self.reward_microalgos exists",
+      "op": "assert // check self.reward_microalgos exists",
+      "stack_out": [
+        "tmp%9#0",
+        "maybe_value%0#1"
+      ]
+    },
+    "467": {
+      "op": "pushint 3000",
+      "defined_out": [
+        "3000",
+        "maybe_value%0#1",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%9#0",
+        "maybe_value%0#1",
+        "3000"
+      ]
+    },
+    "470": {
+      "op": "+",
+      "stack_out": [
+        "tmp%9#0",
+        "tmp%0#0"
+      ]
+    },
+    "471": {
+      "op": ">=",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%11#0"
+      ]
+    },
+    "472": {
+      "error": "insufficient funding amount",
+      "op": "assert // insufficient funding amount",
+      "stack_out": []
+    },
+    "473": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "474": {
+      "op": "bytec 8 // 0x6f70656e",
+      "defined_out": [
+        "\"status\"",
+        "0x6f70656e"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x6f70656e"
+      ]
+    },
+    "476": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "477": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "478": {
+      "op": "return",
+      "stack_out": []
+    },
+    "479": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.submit_work[routing]",
+      "params": {},
+      "block": "submit_work",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0"
+      ]
+    },
+    "482": {
+      "op": "dup",
+      "defined_out": [
+        "proof_hash#0",
+        "proof_hash#0 (copy)"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "proof_hash#0 (copy)"
+      ]
+    },
+    "483": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "proof_hash#0",
+        "proof_hash#0 (copy)"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "proof_hash#0 (copy)",
+        "0"
+      ]
+    },
+    "484": {
+      "error": "invalid array length header",
+      "op": "extract_uint16 // on error: invalid array length header",
+      "defined_out": [
+        "aggregate%array_length%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "aggregate%array_length%0#0"
+      ]
+    },
+    "485": {
+      "op": "pushint 2",
+      "defined_out": [
+        "2",
+        "aggregate%array_length%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "aggregate%array_length%0#0",
+        "2"
+      ]
+    },
+    "487": {
+      "op": "+",
+      "defined_out": [
+        "add%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "add%0#0"
+      ]
+    },
+    "488": {
+      "op": "dig 1",
+      "stack_out": [
+        "proof_hash#0",
+        "add%0#0",
+        "proof_hash#0 (copy)"
+      ]
+    },
+    "490": {
+      "op": "len",
+      "defined_out": [
+        "add%0#0",
+        "len%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "add%0#0",
+        "len%0#0"
+      ]
+    },
+    "491": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "eq%0#0"
+      ]
+    },
+    "492": {
+      "error": "invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "op": "assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "stack_out": [
+        "proof_hash#0"
+      ]
+    },
+    "493": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "proof_hash#0",
+        "0"
+      ]
+    },
+    "494": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "495": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "496": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "proof_hash#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "497": {
+      "op": "bytec 8 // 0x6f70656e",
+      "defined_out": [
+        "0x6f70656e",
+        "maybe_value%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "maybe_value%0#0",
+        "0x6f70656e"
+      ]
+    },
+    "499": {
+      "op": "==",
+      "defined_out": [
+        "proof_hash#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%0#1"
+      ]
+    },
+    "500": {
+      "error": "bounty is not accepting submissions",
+      "op": "assert // bounty is not accepting submissions",
+      "stack_out": [
+        "proof_hash#0"
+      ]
+    },
+    "501": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "proof_hash#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%1#0"
+      ]
+    },
+    "503": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "504": {
+      "op": "bytec 7 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "0",
+        "proof_hash#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%1#0",
+        "0",
+        "\"deadline\""
+      ]
+    },
+    "506": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "proof_hash#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "507": {
+      "error": "check self.deadline exists",
+      "op": "assert // check self.deadline exists",
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "508": {
+      "op": "<=",
+      "defined_out": [
+        "proof_hash#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%2#0"
+      ]
+    },
+    "509": {
+      "error": "submission deadline has passed",
+      "op": "assert // submission deadline has passed",
+      "stack_out": [
+        "proof_hash#0"
+      ]
+    },
+    "510": {
+      "op": "txn Sender",
+      "defined_out": [
+        "proof_hash#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%3#0"
+      ]
+    },
+    "512": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "513": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0",
+        "proof_hash#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%3#0",
+        "0",
+        "\"creator\""
+      ]
+    },
+    "514": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "proof_hash#0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "515": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%3#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "516": {
+      "op": "!=",
+      "defined_out": [
+        "proof_hash#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%4#0"
+      ]
+    },
+    "517": {
+      "error": "creator cannot submit to their own bounty",
+      "op": "assert // creator cannot submit to their own bounty",
+      "stack_out": [
+        "proof_hash#0"
+      ]
+    },
+    "518": {
+      "op": "bytec_3 // \"submission:\"",
+      "defined_out": [
+        "\"submission:\"",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "\"submission:\""
+      ]
+    },
+    "519": {
+      "op": "txn Sender",
+      "defined_out": [
+        "\"submission:\"",
+        "materialized_values%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "\"submission:\"",
+        "materialized_values%0#0"
+      ]
+    },
+    "521": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "522": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%3#0",
+        "proof_hash#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "_%0#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "523": {
+      "op": "bury 1",
+      "stack_out": [
+        "proof_hash#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "525": {
+      "op": "!",
+      "defined_out": [
+        "proof_hash#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "proof_hash#0",
+        "tmp%5#0"
+      ]
+    },
+    "526": {
+      "error": "only one submission per wallet is allowed",
+      "op": "assert // only one submission per wallet is allowed",
+      "stack_out": [
+        "proof_hash#0"
+      ]
+    },
+    "527": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0"
+      ]
+    },
+    "530": {
+      "op": "bytec_3 // \"submission:\"",
+      "stack_out": [
+        "tmp%6#0",
+        "\"submission:\""
+      ]
+    },
+    "531": {
+      "op": "txn Sender",
+      "defined_out": [
+        "\"submission:\"",
+        "materialized_values%1#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "\"submission:\"",
+        "materialized_values%1#0"
+      ]
+    },
+    "533": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "534": {
+      "op": "dup",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0",
+        "box_prefixed_key%1#0 (copy)"
+      ]
+    },
+    "535": {
+      "op": "box_del",
+      "defined_out": [
+        "box_prefixed_key%1#0",
+        "tmp%6#0",
+        "{box_del}"
+      ],
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0",
+        "{box_del}"
+      ]
+    },
+    "536": {
+      "op": "pop",
+      "stack_out": [
+        "tmp%6#0",
+        "box_prefixed_key%1#0"
+      ]
+    },
+    "537": {
+      "op": "swap",
+      "stack_out": [
+        "box_prefixed_key%1#0",
+        "tmp%6#0"
+      ]
+    },
+    "538": {
+      "op": "box_put",
+      "stack_out": []
+    },
+    "539": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "540": {
+      "op": "bytec 4 // \"submission_count\"",
+      "defined_out": [
+        "\"submission_count\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"submission_count\""
+      ]
+    },
+    "542": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%4#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%3#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "543": {
+      "error": "check self.submission_count exists",
+      "op": "assert // check self.submission_count exists",
+      "stack_out": [
+        "maybe_value%3#0"
+      ]
+    },
+    "544": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%3#0",
+        "1"
+      ]
+    },
+    "545": {
+      "op": "+",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "546": {
+      "op": "bytec 4 // \"submission_count\"",
+      "stack_out": [
+        "tmp%7#0",
+        "\"submission_count\""
+      ]
+    },
+    "548": {
+      "op": "swap",
+      "stack_out": [
+        "\"submission_count\"",
+        "tmp%7#0"
+      ]
+    },
+    "549": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "550": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "551": {
+      "op": "return",
+      "stack_out": []
+    },
+    "552": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.close_submissions[routing]",
+      "params": {},
+      "block": "close_submissions",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "553": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "554": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "555": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "556": {
+      "op": "bytec 8 // 0x6f70656e",
+      "defined_out": [
+        "0x6f70656e",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "0x6f70656e"
+      ]
+    },
+    "558": {
+      "op": "==",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "559": {
+      "error": "bounty is not open",
+      "op": "assert // bounty is not open",
+      "stack_out": []
+    },
+    "560": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "562": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "tmp%1#0",
+        "0"
+      ]
+    },
+    "563": {
+      "op": "bytec 7 // \"deadline\"",
+      "defined_out": [
+        "\"deadline\"",
+        "0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "0",
+        "\"deadline\""
+      ]
+    },
+    "565": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "566": {
+      "error": "check self.deadline exists",
+      "op": "assert // check self.deadline exists",
+      "stack_out": [
+        "tmp%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "567": {
+      "op": ">",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "568": {
+      "error": "deadline has not passed yet",
+      "op": "assert // deadline has not passed yet",
+      "stack_out": []
+    },
+    "569": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "570": {
+      "op": "bytec 4 // \"submission_count\"",
+      "defined_out": [
+        "\"submission_count\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"submission_count\""
+      ]
+    },
+    "572": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "573": {
+      "error": "check self.submission_count exists",
+      "op": "assert // check self.submission_count exists",
+      "stack_out": [
+        "maybe_value%2#0"
+      ]
+    },
+    "574": {
+      "op": "bz close_submissions_else_body@3",
+      "stack_out": []
+    },
+    "577": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "578": {
+      "op": "bytec 6 // 0x756e6465725f726576696577",
+      "defined_out": [
+        "\"status\"",
+        "0x756e6465725f726576696577"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x756e6465725f726576696577"
+      ]
+    },
+    "580": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "581": {
+      "op": "bytec 12 // \"review_started_at\"",
+      "defined_out": [
+        "\"review_started_at\""
+      ],
+      "stack_out": [
+        "\"review_started_at\""
+      ]
+    },
+    "583": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "\"review_started_at\"",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "\"review_started_at\"",
+        "tmp%4#0"
+      ]
+    },
+    "585": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "586": {
+      "block": "close_submissions_after_if_else@4",
+      "stack_in": [],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "587": {
+      "op": "return",
+      "stack_out": []
+    },
+    "588": {
+      "block": "close_submissions_else_body@3",
+      "stack_in": [],
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\""
+      ],
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "589": {
+      "op": "bytec 14 // 0x65787069726564",
+      "defined_out": [
+        "\"status\"",
+        "0x65787069726564"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x65787069726564"
+      ]
+    },
+    "591": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "592": {
+      "op": "b close_submissions_after_if_else@4"
+    },
+    "595": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.mark_disputed[routing]",
+      "params": {},
+      "block": "mark_disputed",
+      "stack_in": [],
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "597": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "0"
+      ]
+    },
+    "598": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "0",
+        "\"creator\""
+      ]
+    },
+    "599": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "600": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "tmp%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "601": {
+      "op": "==",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "602": {
+      "error": "only creator can mark the bounty disputed",
+      "op": "assert // only creator can mark the bounty disputed",
+      "stack_out": []
+    },
+    "603": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "604": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "605": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "606": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%1#0"
+      ]
+    },
+    "607": {
+      "op": "bytec 6 // 0x756e6465725f726576696577",
+      "defined_out": [
+        "0x756e6465725f726576696577",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%1#0",
+        "0x756e6465725f726576696577"
+      ]
+    },
+    "609": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "610": {
+      "error": "bounty is not under review",
+      "op": "assert // bounty is not under review",
+      "stack_out": []
+    },
+    "611": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "612": {
+      "op": "bytec 10 // 0x6469737075746564",
+      "defined_out": [
+        "\"status\"",
+        "0x6469737075746564"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x6469737075746564"
+      ]
+    },
+    "614": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "615": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "616": {
+      "op": "return",
+      "stack_out": []
+    },
+    "617": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.approve_winner[routing]",
+      "params": {},
+      "block": "approve_winner",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1"
+    },
+    "620": {
+      "op": "dup",
+      "defined_out": [
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "621": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "len%0#0"
+      ]
+    },
+    "622": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "623": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "eq%0#0"
+      ]
+    },
+    "624": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "625": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%0#1"
+      ]
+    },
+    "627": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "tmp%0#1",
+        "0"
+      ]
+    },
+    "628": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0",
+        "tmp%0#1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%0#1",
+        "0",
+        "\"creator\""
+      ]
+    },
+    "629": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "tmp%0#1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%0#1",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "630": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "winner#0",
+        "tmp%0#1",
+        "maybe_value%0#0"
+      ]
+    },
+    "631": {
+      "op": "==",
+      "defined_out": [
+        "tmp%1#1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%1#1"
+      ]
+    },
+    "632": {
+      "error": "only creator can approve the winner",
+      "op": "assert // only creator can approve the winner",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "633": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "0"
+      ]
+    },
+    "634": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "635": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "636": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "winner#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "637": {
+      "op": "bytec 8 // 0x6f70656e",
+      "defined_out": [
+        "0x6f70656e",
+        "maybe_value%1#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%1#0",
+        "0x6f70656e"
+      ]
+    },
+    "639": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%2#0"
+      ]
+    },
+    "640": {
+      "op": "bnz approve_winner_bool_true@3",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "643": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "0"
+      ]
+    },
+    "644": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "winner#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "645": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "646": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "winner#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "647": {
+      "op": "bytec 6 // 0x756e6465725f726576696577",
+      "defined_out": [
+        "0x756e6465725f726576696577",
+        "maybe_value%2#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%2#0",
+        "0x756e6465725f726576696577"
+      ]
+    },
+    "649": {
+      "op": "==",
+      "defined_out": [
+        "tmp%3#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%3#0"
+      ]
+    },
+    "650": {
+      "op": "bz approve_winner_bool_false@4",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "653": {
+      "block": "approve_winner_bool_true@3",
+      "stack_in": [
+        "winner#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "or_result%0#0"
+      ]
+    },
+    "654": {
+      "error": "bounty is not reviewable",
+      "block": "approve_winner_bool_merge@5",
+      "stack_in": [
+        "winner#0",
+        "or_result%0#0"
+      ],
+      "op": "assert // bounty is not reviewable",
+      "defined_out": [],
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "655": {
+      "op": "bytec_3 // \"submission:\"",
+      "defined_out": [
+        "\"submission:\""
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"submission:\""
+      ]
+    },
+    "656": {
+      "op": "dig 1",
+      "defined_out": [
+        "\"submission:\"",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"submission:\"",
+        "winner#0"
+      ]
+    },
+    "658": {
+      "op": "dup",
+      "defined_out": [
+        "\"submission:\"",
+        "winner#0",
+        "winner#0 (copy)"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"submission:\"",
+        "winner#0 (copy)",
+        "winner#0 (copy)"
+      ]
+    },
+    "659": {
+      "op": "cover 2",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "\"submission:\"",
+        "winner#0 (copy)"
+      ]
+    },
+    "661": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "662": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%3#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "_%0#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "663": {
+      "op": "bury 1",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "665": {
+      "error": "winner must have a recorded submission",
+      "op": "assert // winner must have a recorded submission",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "666": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0"
+      ]
+    },
+    "667": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0",
+        "\"creator\""
+      ]
+    },
+    "668": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%4#0",
+        "maybe_value%3#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%3#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "669": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "670": {
+      "op": "dig 1",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%3#0",
+        "winner#0 (copy)"
+      ]
+    },
+    "672": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%4#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "tmp%4#0"
+      ]
+    },
+    "673": {
+      "error": "creator cannot be the winner",
+      "op": "assert // creator cannot be the winner",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "674": {
+      "op": "itxn_begin"
+    },
+    "675": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0"
+      ]
+    },
+    "676": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0",
+        "\"reward_microalgos\""
+      ]
+    },
+    "677": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%5#0",
+        "maybe_value%4#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%4#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "678": {
+      "error": "check self.reward_microalgos exists",
+      "op": "assert // check self.reward_microalgos exists",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "679": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "681": {
+      "op": "dup",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "winner#0 (copy)"
+      ]
+    },
+    "682": {
+      "op": "itxn_field Receiver",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "684": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "pay",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "pay"
+      ]
+    },
+    "685": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "687": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0"
+      ]
+    },
+    "688": {
+      "op": "itxn_field Fee",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "690": {
+      "op": "itxn_submit"
+    },
+    "691": {
+      "op": "bytec 9 // \"winner\"",
+      "defined_out": [
+        "\"winner\"",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "\"winner\""
+      ]
+    },
+    "693": {
+      "op": "swap",
+      "stack_out": [
+        "winner#0",
+        "\"winner\"",
+        "winner#0"
+      ]
+    },
+    "694": {
+      "op": "app_global_put",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "695": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"status\""
+      ]
+    },
+    "696": {
+      "op": "bytec 15 // 0x636f6d706c65746564",
+      "defined_out": [
+        "\"status\"",
+        "0x636f6d706c65746564",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"status\"",
+        "0x636f6d706c65746564"
+      ]
+    },
+    "698": {
+      "op": "app_global_put",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "699": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "1"
+      ]
+    },
+    "700": {
+      "op": "return",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "701": {
+      "block": "approve_winner_bool_false@4",
+      "stack_in": [
+        "winner#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "or_result%0#0"
+      ]
+    },
+    "702": {
+      "op": "b approve_winner_bool_merge@5"
+    },
+    "705": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.refund_creator[routing]",
+      "params": {},
+      "block": "refund_creator",
+      "stack_in": [],
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "707": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "0"
+      ]
+    },
+    "708": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "0",
+        "\"creator\""
+      ]
+    },
+    "709": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "710": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "tmp%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "711": {
+      "op": "swap",
+      "stack_out": [
+        "maybe_value%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "712": {
+      "op": "dig 1",
+      "defined_out": [
+        "maybe_value%0#0",
+        "maybe_value%0#0 (copy)",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "tmp%0#0",
+        "maybe_value%0#0 (copy)"
+      ]
+    },
+    "714": {
+      "op": "==",
+      "defined_out": [
+        "maybe_value%0#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "tmp%1#0"
+      ]
+    },
+    "715": {
+      "error": "only creator can refund the bounty",
+      "op": "assert // only creator can refund the bounty",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "716": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%0#0",
+        "0"
+      ]
+    },
+    "717": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "718": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%0#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "719": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "720": {
+      "op": "bytec 14 // 0x65787069726564",
+      "defined_out": [
+        "0x65787069726564",
+        "maybe_value%0#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%1#0",
+        "0x65787069726564"
+      ]
+    },
+    "722": {
+      "op": "==",
+      "defined_out": [
+        "maybe_value%0#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "tmp%2#0"
+      ]
+    },
+    "723": {
+      "error": "creator refunds are only allowed after expiry",
+      "op": "assert // creator refunds are only allowed after expiry",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "724": {
+      "op": "itxn_begin"
+    },
+    "725": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%0#0",
+        "0"
+      ]
+    },
+    "726": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "0",
+        "\"reward_microalgos\""
+      ]
+    },
+    "727": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%3#0",
+        "maybe_value%0#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "728": {
+      "error": "check self.reward_microalgos exists",
+      "op": "assert // check self.reward_microalgos exists",
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "729": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "731": {
+      "op": "itxn_field Receiver",
+      "stack_out": []
+    },
+    "733": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "pay"
+      ],
+      "stack_out": [
+        "pay"
+      ]
+    },
+    "734": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "736": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "737": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "739": {
+      "op": "itxn_submit"
+    },
+    "740": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "741": {
+      "op": "bytec 16 // 0x726566756e646564",
+      "defined_out": [
+        "\"status\"",
+        "0x726566756e646564"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x726566756e646564"
+      ]
+    },
+    "743": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "744": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "745": {
+      "op": "return",
+      "stack_out": []
+    },
+    "746": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.dao_approve_winner[routing]",
+      "params": {},
+      "block": "dao_approve_winner",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1"
+    },
+    "749": {
+      "op": "dup",
+      "defined_out": [
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "750": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "len%0#0"
+      ]
+    },
+    "751": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "752": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "eq%0#0"
+      ]
+    },
+    "753": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "754": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%0#1"
+      ]
+    },
+    "756": {
+      "op": "global CreatorAddress",
+      "defined_out": [
+        "tmp%0#1",
+        "tmp%1#1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%0#1",
+        "tmp%1#1"
+      ]
+    },
+    "758": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%2#0"
+      ]
+    },
+    "759": {
+      "error": "only the DAO executor can finalize the dispute",
+      "op": "assert // only the DAO executor can finalize the dispute",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "760": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "0"
+      ]
+    },
+    "761": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "762": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "763": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "winner#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "764": {
+      "op": "bytec 6 // 0x756e6465725f726576696577",
+      "defined_out": [
+        "0x756e6465725f726576696577",
+        "maybe_value%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%0#0",
+        "0x756e6465725f726576696577"
+      ]
+    },
+    "766": {
+      "op": "==",
+      "defined_out": [
+        "tmp%3#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%3#0"
+      ]
+    },
+    "767": {
+      "op": "bnz dao_approve_winner_bool_true@3",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "770": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "0"
+      ]
+    },
+    "771": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "winner#0",
+        "0",
+        "\"status\""
+      ]
+    },
+    "772": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "773": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "winner#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "774": {
+      "op": "bytec 10 // 0x6469737075746564",
+      "defined_out": [
+        "0x6469737075746564",
+        "maybe_value%1#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "maybe_value%1#0",
+        "0x6469737075746564"
+      ]
+    },
+    "776": {
+      "op": "==",
+      "defined_out": [
+        "tmp%4#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "tmp%4#0"
+      ]
+    },
+    "777": {
+      "op": "bz dao_approve_winner_bool_false@4",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "780": {
+      "block": "dao_approve_winner_bool_true@3",
+      "stack_in": [
+        "winner#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "or_result%0#0"
+      ]
+    },
+    "781": {
+      "error": "bounty is not dispute-settleable",
+      "block": "dao_approve_winner_bool_merge@5",
+      "stack_in": [
+        "winner#0",
+        "or_result%0#0"
+      ],
+      "op": "assert // bounty is not dispute-settleable",
+      "defined_out": [],
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "782": {
+      "op": "bytec_3 // \"submission:\"",
+      "defined_out": [
+        "\"submission:\""
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"submission:\""
+      ]
+    },
+    "783": {
+      "op": "dig 1",
+      "defined_out": [
+        "\"submission:\"",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"submission:\"",
+        "winner#0"
+      ]
+    },
+    "785": {
+      "op": "dup",
+      "defined_out": [
+        "\"submission:\"",
+        "winner#0",
+        "winner#0 (copy)"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"submission:\"",
+        "winner#0 (copy)",
+        "winner#0 (copy)"
+      ]
+    },
+    "786": {
+      "op": "cover 2",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "\"submission:\"",
+        "winner#0 (copy)"
+      ]
+    },
+    "788": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "789": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%2#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "_%0#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "790": {
+      "op": "bury 1",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "792": {
+      "error": "winner must have a recorded submission",
+      "op": "assert // winner must have a recorded submission",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "793": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0"
+      ]
+    },
+    "794": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0",
+        "\"creator\""
+      ]
+    },
+    "795": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%3#0",
+        "maybe_value%2#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%2#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "796": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "797": {
+      "op": "dig 1",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%2#0",
+        "winner#0 (copy)"
+      ]
+    },
+    "799": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%5#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "tmp%5#0"
+      ]
+    },
+    "800": {
+      "error": "creator cannot be the winner",
+      "op": "assert // creator cannot be the winner",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "801": {
+      "op": "itxn_begin"
+    },
+    "802": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0"
+      ]
+    },
+    "803": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0",
+        "\"reward_microalgos\""
+      ]
+    },
+    "804": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%4#0",
+        "maybe_value%3#0",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%3#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "805": {
+      "error": "check self.reward_microalgos exists",
+      "op": "assert // check self.reward_microalgos exists",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "806": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "808": {
+      "op": "dup",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "winner#0 (copy)"
+      ]
+    },
+    "809": {
+      "op": "itxn_field Receiver",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "811": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "pay",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "pay"
+      ]
+    },
+    "812": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "814": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "0"
+      ]
+    },
+    "815": {
+      "op": "itxn_field Fee",
+      "stack_out": [
+        "winner#0",
+        "winner#0"
+      ]
+    },
+    "817": {
+      "op": "itxn_submit"
+    },
+    "818": {
+      "op": "bytec 9 // \"winner\"",
+      "defined_out": [
+        "\"winner\"",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "winner#0",
+        "\"winner\""
+      ]
+    },
+    "820": {
+      "op": "swap",
+      "stack_out": [
+        "winner#0",
+        "\"winner\"",
+        "winner#0"
+      ]
+    },
+    "821": {
+      "op": "app_global_put",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "822": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"status\""
+      ]
+    },
+    "823": {
+      "op": "bytec 15 // 0x636f6d706c65746564",
+      "defined_out": [
+        "\"status\"",
+        "0x636f6d706c65746564",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "\"status\"",
+        "0x636f6d706c65746564"
+      ]
+    },
+    "825": {
+      "op": "app_global_put",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "826": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "winner#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "1"
+      ]
+    },
+    "827": {
+      "op": "return",
+      "stack_out": [
+        "winner#0"
+      ]
+    },
+    "828": {
+      "block": "dao_approve_winner_bool_false@4",
+      "stack_in": [
+        "winner#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "winner#0",
+        "or_result%0#0"
+      ]
+    },
+    "829": {
+      "op": "b dao_approve_winner_bool_merge@5"
+    },
+    "832": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.dao_refund_creator[routing]",
+      "params": {},
+      "block": "dao_refund_creator",
+      "stack_in": [],
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "834": {
+      "op": "global CreatorAddress",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%1#0"
+      ]
+    },
+    "836": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "837": {
+      "error": "only the DAO executor can finalize the dispute",
+      "op": "assert // only the DAO executor can finalize the dispute",
+      "stack_out": []
+    },
+    "838": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "839": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "840": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "841": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "842": {
+      "op": "bytec 6 // 0x756e6465725f726576696577",
+      "defined_out": [
+        "0x756e6465725f726576696577",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "0x756e6465725f726576696577"
+      ]
+    },
+    "844": {
+      "op": "==",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "845": {
+      "op": "bnz dao_refund_creator_bool_true@3",
+      "stack_out": []
+    },
+    "848": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "849": {
+      "op": "bytec_0 // \"status\"",
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "850": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "851": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%1#0"
+      ]
+    },
+    "852": {
+      "op": "bytec 10 // 0x6469737075746564",
+      "defined_out": [
+        "0x6469737075746564",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "maybe_value%1#0",
+        "0x6469737075746564"
+      ]
+    },
+    "854": {
+      "op": "==",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "855": {
+      "op": "bz dao_refund_creator_bool_false@4",
+      "stack_out": []
+    },
+    "858": {
+      "block": "dao_refund_creator_bool_true@3",
+      "stack_in": [],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "or_result%0#0"
+      ]
+    },
+    "859": {
+      "error": "bounty is not dispute-settleable",
+      "block": "dao_refund_creator_bool_merge@5",
+      "stack_in": [
+        "or_result%0#0"
+      ],
+      "op": "assert // bounty is not dispute-settleable",
+      "defined_out": [],
+      "stack_out": []
+    },
+    "860": {
+      "op": "itxn_begin"
+    },
+    "861": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "862": {
+      "op": "bytec_1 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"creator\""
+      ]
+    },
+    "863": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "864": {
+      "error": "check self.creator exists",
+      "op": "assert // check self.creator exists",
+      "stack_out": [
+        "maybe_value%2#0"
+      ]
+    },
+    "865": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%2#0",
+        "0"
+      ]
+    },
+    "866": {
+      "op": "bytec_2 // \"reward_microalgos\"",
+      "defined_out": [
+        "\"reward_microalgos\"",
+        "0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "0",
+        "\"reward_microalgos\""
+      ]
+    },
+    "867": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%3#0",
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "868": {
+      "error": "check self.reward_microalgos exists",
+      "op": "assert // check self.reward_microalgos exists",
+      "stack_out": [
+        "maybe_value%2#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "869": {
+      "op": "itxn_field Amount",
+      "stack_out": [
+        "maybe_value%2#0"
+      ]
+    },
+    "871": {
+      "op": "itxn_field Receiver",
+      "stack_out": []
+    },
+    "873": {
+      "op": "intc_1 // pay",
+      "defined_out": [
+        "pay"
+      ],
+      "stack_out": [
+        "pay"
+      ]
+    },
+    "874": {
+      "op": "itxn_field TypeEnum",
+      "stack_out": []
+    },
+    "876": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "877": {
+      "op": "itxn_field Fee",
+      "stack_out": []
+    },
+    "879": {
+      "op": "itxn_submit"
+    },
+    "880": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\""
+      ],
+      "stack_out": [
+        "\"status\""
+      ]
+    },
+    "881": {
+      "op": "bytec 16 // 0x726566756e646564",
+      "defined_out": [
+        "\"status\"",
+        "0x726566756e646564"
+      ],
+      "stack_out": [
+        "\"status\"",
+        "0x726566756e646564"
+      ]
+    },
+    "883": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "884": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "885": {
+      "op": "return",
+      "stack_out": []
+    },
+    "886": {
+      "block": "dao_refund_creator_bool_false@4",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "or_result%0#0"
+      ],
+      "stack_out": [
+        "or_result%0#0"
+      ]
+    },
+    "887": {
+      "op": "b dao_refund_creator_bool_merge@5"
+    },
+    "890": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.get_status[routing]",
+      "params": {},
+      "block": "get_status",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "891": {
+      "op": "bytec_0 // \"status\"",
+      "defined_out": [
+        "\"status\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"status\""
+      ]
+    },
+    "892": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "893": {
+      "error": "check self.status exists",
+      "op": "assert // check self.status exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "894": {
+      "op": "dup",
+      "defined_out": [
+        "maybe_value%0#0",
+        "maybe_value%0#0 (copy)"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%0#0 (copy)"
+      ]
+    },
+    "895": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%length%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "aggregate%length%0#0"
+      ]
+    },
+    "896": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "aggregate%as_bytes%0#0"
+      ]
+    },
+    "897": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%length_uint16%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "aggregate%length_uint16%0#0"
+      ]
+    },
+    "900": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%length_uint16%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "901": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0"
+      ]
+    },
+    "902": {
+      "op": "bytec 5 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%encoded_value%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "904": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%encoded_value%0#0"
+      ]
+    },
+    "905": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "906": {
+      "op": "log",
+      "stack_out": []
+    },
+    "907": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "908": {
+      "op": "return",
+      "stack_out": []
+    },
+    "909": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.get_submission_count[routing]",
+      "params": {},
+      "block": "get_submission_count",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "910": {
+      "op": "bytec 4 // \"submission_count\"",
+      "defined_out": [
+        "\"submission_count\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"submission_count\""
+      ]
+    },
+    "912": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "913": {
+      "error": "check self.submission_count exists",
+      "op": "assert // check self.submission_count exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "914": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "915": {
+      "op": "bytec 5 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "917": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "918": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "919": {
+      "op": "log",
+      "stack_out": []
+    },
+    "920": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "921": {
+      "op": "return",
+      "stack_out": []
+    },
+    "922": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.has_submission[routing]",
+      "params": {},
+      "block": "has_submission",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0"
+      ]
+    },
+    "925": {
+      "op": "dup",
+      "defined_out": [
+        "submitter#0",
+        "submitter#0 (copy)"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "submitter#0 (copy)"
+      ]
+    },
+    "926": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "len%0#0"
+      ]
+    },
+    "927": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "928": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "eq%0#0"
+      ]
+    },
+    "929": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "submitter#0"
+      ]
+    },
+    "930": {
+      "op": "bytec_3 // \"submission:\"",
+      "defined_out": [
+        "\"submission:\"",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "\"submission:\""
+      ]
+    },
+    "931": {
+      "op": "swap",
+      "stack_out": [
+        "\"submission:\"",
+        "submitter#0"
+      ]
+    },
+    "932": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "933": {
+      "op": "box_len",
+      "defined_out": [
+        "_%0#0",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "_%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "934": {
+      "op": "bury 1",
+      "stack_out": [
+        "maybe_exists%0#0"
+      ]
+    },
+    "936": {
+      "op": "pushbytes 0x00",
+      "defined_out": [
+        "0x00",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "maybe_exists%0#0",
+        "0x00"
+      ]
+    },
+    "939": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "0x00",
+        "maybe_exists%0#0"
+      ],
+      "stack_out": [
+        "maybe_exists%0#0",
+        "0x00",
+        "0"
+      ]
+    },
+    "940": {
+      "op": "uncover 2",
+      "stack_out": [
+        "0x00",
+        "0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "942": {
+      "op": "setbit",
+      "defined_out": [
+        "aggregate%encoded_bool%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_bool%0#0"
+      ]
+    },
+    "943": {
+      "op": "bytec 5 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%encoded_bool%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_bool%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "945": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%encoded_bool%0#0"
+      ]
+    },
+    "946": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "947": {
+      "op": "log",
+      "stack_out": []
+    },
+    "948": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "949": {
+      "op": "return",
+      "stack_out": []
+    },
+    "950": {
+      "subroutine": "bounty_escrow.contract.BountyEscrowContract.get_submission_hash[routing]",
+      "params": {},
+      "block": "get_submission_hash",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0"
+      ]
+    },
+    "953": {
+      "op": "dup",
+      "defined_out": [
+        "submitter#0",
+        "submitter#0 (copy)"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "submitter#0 (copy)"
+      ]
+    },
+    "954": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "len%0#0"
+      ]
+    },
+    "955": {
+      "op": "intc_2 // 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "956": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "eq%0#0"
+      ]
+    },
+    "957": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "submitter#0"
+      ]
+    },
+    "958": {
+      "op": "bytec_3 // \"submission:\"",
+      "defined_out": [
+        "\"submission:\"",
+        "submitter#0"
+      ],
+      "stack_out": [
+        "submitter#0",
+        "\"submission:\""
+      ]
+    },
+    "959": {
+      "op": "swap",
+      "stack_out": [
+        "\"submission:\"",
+        "submitter#0"
+      ]
+    },
+    "960": {
+      "op": "concat",
+      "defined_out": [
+        "box_prefixed_key%0#0"
+      ],
+      "stack_out": [
+        "box_prefixed_key%0#0"
+      ]
+    },
+    "961": {
+      "op": "box_get",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "962": {
+      "op": "pushbytes 0x",
+      "defined_out": [
+        "0x",
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0",
+        "0x"
+      ]
+    },
+    "964": {
+      "op": "cover 2",
+      "stack_out": [
+        "0x",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "966": {
+      "op": "select",
+      "defined_out": [
+        "state_get%0#0"
+      ],
+      "stack_out": [
+        "state_get%0#0"
+      ]
+    },
+    "967": {
+      "op": "dup",
+      "defined_out": [
+        "state_get%0#0",
+        "state_get%0#0 (copy)"
+      ],
+      "stack_out": [
+        "state_get%0#0",
+        "state_get%0#0 (copy)"
+      ]
+    },
+    "968": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%length%0#0",
+        "state_get%0#0"
+      ],
+      "stack_out": [
+        "state_get%0#0",
+        "aggregate%length%0#0"
+      ]
+    },
+    "969": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%0#0",
+        "state_get%0#0"
+      ],
+      "stack_out": [
+        "state_get%0#0",
+        "aggregate%as_bytes%0#0"
+      ]
+    },
+    "970": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%length_uint16%0#0",
+        "state_get%0#0"
+      ],
+      "stack_out": [
+        "state_get%0#0",
+        "aggregate%length_uint16%0#0"
+      ]
+    },
+    "973": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%length_uint16%0#0",
+        "state_get%0#0"
+      ]
+    },
+    "974": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0"
+      ]
+    },
+    "975": {
+      "op": "bytec 5 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%encoded_value%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "977": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%encoded_value%0#0"
+      ]
+    },
+    "978": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "979": {
+      "op": "log",
+      "stack_out": []
+    },
+    "980": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "981": {
+      "op": "return",
+      "stack_out": []
+    }
+  }
+}
