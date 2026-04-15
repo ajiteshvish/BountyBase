@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+from urllib.parse import urlparse
 
 from dotenv import load_dotenv
 
@@ -22,20 +23,61 @@ def _csv_env(name: str, default: list[str]) -> list[str]:
     return [item.strip() for item in raw.split(",") if item.strip()]
 
 
+def _normalize_url(value: str) -> str:
+    return value.strip().rstrip("/")
+
+
+def _host_from_url(value: str) -> str | None:
+    if not value:
+        return None
+
+    parsed = urlparse(value if "://" in value else f"https://{value}")
+    return parsed.netloc or parsed.path or None
+
+
+def _unique(values: list[str]) -> list[str]:
+    seen: set[str] = set()
+    result: list[str] = []
+
+    for value in values:
+        cleaned = value.strip()
+        if cleaned and cleaned not in seen:
+            seen.add(cleaned)
+            result.append(cleaned)
+
+    return result
+
+
 API_ENV = os.getenv("API_ENV", "development").strip().lower()
 API_HOST = os.getenv("API_HOST", "127.0.0.1").strip()
 API_PORT = int(os.getenv("API_PORT", "8000"))
 
-FRONTEND_ORIGIN = os.getenv("FRONTEND_ORIGIN", "http://localhost:3000").strip()
-API_BASE_URL = os.getenv("API_BASE_URL", f"http://{API_HOST}:{API_PORT}").strip()
+DEFAULT_FRONTEND_ORIGIN = (
+    "https://bounty-base.vercel.app"
+    if API_ENV == "production"
+    else "http://localhost:3000"
+)
+FRONTEND_ORIGIN = _normalize_url(os.getenv("FRONTEND_ORIGIN", DEFAULT_FRONTEND_ORIGIN))
+
+default_api_base_url = os.getenv("RENDER_EXTERNAL_URL", "").strip() or (
+    "https://bountybase-nvqo.onrender.com"
+    if API_ENV == "production"
+    else f"http://{API_HOST}:{API_PORT}"
+)
+API_BASE_URL = _normalize_url(os.getenv("API_BASE_URL", default_api_base_url))
 
 CORS_ORIGINS = _csv_env(
     "CORS_ORIGINS",
-    [FRONTEND_ORIGIN, "http://127.0.0.1:3000"],
+    _unique([FRONTEND_ORIGIN, "http://localhost:3000", "http://127.0.0.1:3000"]),
 )
+api_base_host = _host_from_url(API_BASE_URL)
 TRUSTED_HOSTS = _csv_env(
     "TRUSTED_HOSTS",
-    ["localhost", "127.0.0.1"],
+    _unique([
+        "localhost",
+        "127.0.0.1",
+        api_base_host or "",
+    ]),
 )
 
 SUPABASE_URL = _required_env("SUPABASE_URL")

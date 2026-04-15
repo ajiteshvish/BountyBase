@@ -1,7 +1,19 @@
-const SERVER_API_BASE =
-  process.env.API_BASE_URL ||
-  process.env.NEXT_PUBLIC_API_BASE_URL ||
-  'http://127.0.0.1:8000';
+const PRODUCTION_API_BASE_URL = 'https://bountybase-nvqo.onrender.com';
+
+function getServerApiBase() {
+  const configuredBase =
+    process.env.API_BASE_URL || process.env.NEXT_PUBLIC_API_BASE_URL;
+
+  if (configuredBase) {
+    return configuredBase.replace(/\/+$/, '');
+  }
+
+  return process.env.NODE_ENV === 'production'
+    ? PRODUCTION_API_BASE_URL
+    : 'http://127.0.0.1:8000';
+}
+
+const SERVER_API_BASE = getServerApiBase();
 
 export async function readJsonIfPresent<T>(response: Response): Promise<T | null> {
   const raw = await response.text();
