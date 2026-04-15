@@ -27,6 +27,32 @@ def _normalize_url(value: str) -> str:
     return value.strip().rstrip("/")
 
 
+def _csv_url_env(name: str, default: list[str]) -> list[str]:
+    return [_normalize_url(item) for item in _csv_env(name, default)]
+
+
+def _pick_api_base_url(raw_value: str, *, production: bool) -> str:
+    candidates = [_normalize_url(item) for item in raw_value.split(",") if item.strip()]
+    if not candidates:
+        return ""
+
+    if production:
+        return (
+            next((value for value in candidates if value.startswith("https://")), None)
+            or next(
+                (
+                    value
+                    for value in candidates
+                    if "127.0.0.1" not in value and "localhost" not in value
+                ),
+                None,
+            )
+            or candidates[0]
+        )
+
+    return candidates[0]
+
+
 def _host_from_url(value: str) -> str | None:
     if not value:
         return None
@@ -64,9 +90,12 @@ default_api_base_url = os.getenv("RENDER_EXTERNAL_URL", "").strip() or (
     if API_ENV == "production"
     else f"http://{API_HOST}:{API_PORT}"
 )
-API_BASE_URL = _normalize_url(os.getenv("API_BASE_URL", default_api_base_url))
+API_BASE_URL = _pick_api_base_url(
+    os.getenv("API_BASE_URL", default_api_base_url),
+    production=API_ENV == "production",
+)
 
-CORS_ORIGINS = _csv_env(
+CORS_ORIGINS = _csv_url_env(
     "CORS_ORIGINS",
     _unique([FRONTEND_ORIGIN, "http://localhost:3000", "http://127.0.0.1:3000"]),
 )
