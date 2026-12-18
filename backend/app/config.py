@@ -86,7 +86,7 @@ DEFAULT_FRONTEND_ORIGIN = (
 FRONTEND_ORIGIN = _normalize_url(os.getenv("FRONTEND_ORIGIN", DEFAULT_FRONTEND_ORIGIN))
 
 default_api_base_url = os.getenv("RENDER_EXTERNAL_URL", "").strip() or (
-    "https://bountybase-nvqo.onrender.com"
+    "https://bountybase-fpd5.onrender.com"
     if API_ENV == "production"
     else f"http://{API_HOST}:{API_PORT}"
 )
@@ -118,9 +118,19 @@ SUPABASE_SERVICE_ROLE_KEY = (
 JWT_SECRET = _required_env("JWT_SECRET")
 ESCROW_ENCRYPTION_KEY = _required_env("ESCROW_ENCRYPTION_KEY")
 
-ALGOD_SERVER = os.getenv("ALGOD_SERVER", "https://testnet-api.algonode.cloud").strip()
+ALGOD_SERVER = _normalize_url(
+    os.getenv("ALGOD_SERVER", "https://testnet-api.4160.nodely.dev")
+)
+ALGOD_FALLBACK_SERVERS = _csv_url_env(
+    "ALGOD_FALLBACK_SERVERS",
+    [
+        "https://testnet-api.4160.nodely.dev",
+        "https://testnet-api.algonode.cloud",
+    ],
+)
 ALGOD_TOKEN = os.getenv("ALGOD_TOKEN", "").strip()
 ALGOD_PORT = os.getenv("ALGOD_PORT", "443").strip()
+ALGOD_USER_AGENT = os.getenv("ALGOD_USER_AGENT", "BountyBase/1.0").strip() or "BountyBase/1.0"
 
 NONCE_EXPIRY_SECONDS = int(os.getenv("NONCE_EXPIRY_SECONDS", "300"))
 ENABLE_DOCS = os.getenv("ENABLE_DOCS", "true").strip().lower() == "true"

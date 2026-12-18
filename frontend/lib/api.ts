@@ -1,4 +1,4 @@
-const PRODUCTION_API_BASE_URL = 'https://bountybase-nvqo.onrender.com';
+const PRODUCTION_API_BASE_URL = 'https://bountybase-fpd5.onrender.com';
 
 function normalizeApiBaseUrl(rawValue: string) {
   const candidates = rawValue
