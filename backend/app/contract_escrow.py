@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import base64
+import json
 import re
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -119,8 +120,51 @@ def _build_deployer_balance_http_error(exc: Exception, deployer_address: str) ->
     )
 
 
+_COMPILED_PROGRAM_CACHE: dict[str, bytes] = {}
+
+
+def _load_precompiled_arc56_program(path: Path) -> bytes | None:
+    name = path.name.lower()
+    if "approval" in name:
+        program_key = "approval"
+    elif "clear" in name:
+        program_key = "clear"
+    else:
+        return None
+
+    candidate_arc56_paths = [
+        path.parent / "BountyEscrowContract.arc56.json",
+        Path(__file__).resolve().parents[2]
+        / "contracts"
+        / "bounty_escrow"
+        / "backend"
+        / "contract_artifacts"
+        / "BountyEscrowContract.arc56.json",
+    ]
+    for arc56_path in candidate_arc56_paths:
+        if not arc56_path.exists():
+            continue
+        try:
+            payload = json.loads(arc56_path.read_text())
+            encoded = (payload.get("byteCode") or {}).get(program_key)
+            if isinstance(encoded, str) and encoded.strip():
+                return base64.b64decode(encoded)
+        except Exception:
+            continue
+    return None
+
+
 def _compile_program(path_value: str) -> bytes:
+    cached = _COMPILED_PROGRAM_CACHE.get(path_value)
+    if cached is not None:
+        return cached
+
     path = Path(path_value)
+    precompiled = _load_precompiled_arc56_program(path)
+    if precompiled is not None:
+        _COMPILED_PROGRAM_CACHE[path_value] = precompiled
+        return precompiled
+
     if not path.exists():
         raise HTTPException(
             status_code=500,
@@ -135,7 +179,9 @@ def _compile_program(path_value: str) -> bytes:
         "compiling the smart contract",
         lambda: algod_client.compile(source),
     )
-    return base64.b64decode(compiled["result"])
+    compiled_bytes = base64.b64decode(compiled["result"])
+    _COMPILED_PROGRAM_CACHE[path_value] = compiled_bytes
+    return compiled_bytes
 
 
 def _load_contract_global_state(app_id: int) -> dict:

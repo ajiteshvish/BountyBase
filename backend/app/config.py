@@ -125,6 +125,7 @@ ALGOD_FALLBACK_SERVERS = _csv_url_env(
     "ALGOD_FALLBACK_SERVERS",
     [
         "https://testnet-api.4160.nodely.dev",
+        "https://algorand-testnet-algod.gateway.tatum.io",
         "https://testnet-api.algonode.cloud",
     ],
 )
